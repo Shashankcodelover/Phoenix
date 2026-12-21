@@ -1,4 +1,9 @@
-# Phoenix — Career Accelerator & Hackathon Platform
+﻿# Phoenix — Career Accelerator & Hackathon Platform
+
+[![CI](https://github.com/Shashankcodelover/Phoenix/actions/workflows/ci.yml/badge.svg)](https://github.com/Shashankcodelover/Phoenix/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Shashankcodelover/Phoenix)](https://github.com/Shashankcodelover/Phoenix/releases)
+
 
 [![Automated Tests](https://img.shields.io/badge/Tests-491%2F491%20Passing-brightgreen?style=for-the-badge&logo=node.js)](sup-backend/test/)
 [![Backend](https://img.shields.io/badge/Backend-Node.js%20%7C%20Express%205-blue?style=for-the-badge&logo=express)](sup-backend/)
@@ -164,3 +169,4 @@ Verified screenshots of key application workflows:
 ![Chaos Failover Flow](docs/phoenix_chaos_failover_verified.png)
 ![Home Flow](docs/phoenix_home_verified.png)
 ![Singularity Flow](docs/phoenix_singularity_verified.png)
+
